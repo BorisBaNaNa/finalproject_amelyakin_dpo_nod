@@ -1,0 +1,1 @@
+"""Пакет valutatrade_hub."""
