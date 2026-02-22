@@ -1,0 +1,62 @@
+{
+  "pairs": {
+    "BTC_USD": {
+      "rate": 67382.0,
+      "updated_at": "2026-02-22T18:14:54.881970Z",
+      "source": "CoinGecko"
+    },
+    "ETH_USD": {
+      "rate": 1941.04,
+      "updated_at": "2026-02-22T18:14:54.881970Z",
+      "source": "CoinGecko"
+    },
+    "SOL_USD": {
+      "rate": 83.08,
+      "updated_at": "2026-02-22T18:14:54.881970Z",
+      "source": "CoinGecko"
+    },
+    "USDT_USD": {
+      "rate": 0.999657,
+      "updated_at": "2026-02-22T18:14:54.881970Z",
+      "source": "CoinGecko"
+    },
+    "BNB_USD": {
+      "rate": 612.01,
+      "updated_at": "2026-02-22T18:14:54.881970Z",
+      "source": "CoinGecko"
+    },
+    "ADA_USD": {
+      "rate": 0.269495,
+      "updated_at": "2026-02-22T18:14:54.881970Z",
+      "source": "CoinGecko"
+    },
+    "XRP_USD": {
+      "rate": 1.39,
+      "updated_at": "2026-02-22T18:14:54.881970Z",
+      "source": "CoinGecko"
+    },
+    "DOGE_USD": {
+      "rate": 0.094925,
+      "updated_at": "2026-02-22T18:14:54.881970Z",
+      "source": "CoinGecko"
+    }
+  },
+  "source": "ParserService",
+  "last_refresh": "2026-02-22T18:14:54.881970Z",
+  "EUR_USD": {
+    "rate": 1.1,
+    "updated_at": "2026-02-22T18:20:21.723346"
+  },
+  "BTC_RUB": {
+    "rate": 4090909.0909090913,
+    "updated_at": "2026-02-22T18:19:11.605714"
+  },
+  "EUR_RUB": {
+    "rate": 100.00000000000001,
+    "updated_at": "2026-02-22T18:19:11.606653"
+  },
+  "USD_RUB": {
+    "rate": 90.90909090909092,
+    "updated_at": "2026-02-22T18:19:11.607259"
+  }
+}

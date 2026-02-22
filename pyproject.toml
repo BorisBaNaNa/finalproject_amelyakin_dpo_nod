@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "finalproject-amelyakin_dpo_nod"
-version = "0.0.1"
+version = "0.1.0"
 description = "Финальный проект для семестра 01"
 authors = ["Boris Amelyakin <superboris2001@yandex.ru>"]
 readme = "README.md"
